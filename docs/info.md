@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+the project has 2 inputs and 7 output that corresponding to the display, and display the name 
 
 ## How to test
 
-Explain how to use your project
+each input has a letter 00 the L, 01 the 0, 10 the R and 11 the E
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+7 Segments display 
