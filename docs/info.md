@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-the project has 2 inputs and 7 output that corresponding to the display, and display the name 
+the project has 2 inputs and 7 output that corresponding to the display
 
 ## How to test
 
